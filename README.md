@@ -1,4 +1,4 @@
-# 📋 Gerenciador de Tarefas — Full Stack
+# 📋 Gerenciador de Tarefas
 
 > React + Node.js + Express + SQLite
 
